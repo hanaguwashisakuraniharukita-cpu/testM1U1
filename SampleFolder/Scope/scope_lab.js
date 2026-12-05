@@ -29,6 +29,29 @@ const functionConst ="I'm a block-scoped const";
 
 show();
 
-console.log(functionVar); // Throws ReferenceError
-console.log(functionLet); // Throws ReferenceError
-console.log(functionConst); // Throws ReferenceError
+//console.log(functionVar); // Throws ReferenceError
+//console.log(functionLet); // Throws ReferenceError
+//console.log(functionConst); // Throws ReferenceError
+
+{
+    let taskLet = "最初のLet";
+    const taskConst = "最初のConst";
+    var taskVar = "最初のvar";
+
+    taskLet = "戦国武将と";
+    taskVar = "能楽";
+    //taskConst= "原田香織";
+
+    console.log(taskLet);
+    console.log(taskVar);
+    console.log(taskConst);
+    
+}
+
+taskLet = "戦国武将と";
+taskVar = "能楽";
+taskConst ="原田香織";
+
+console.log(taskLet);
+console.log(taskVar);
+console.log(taskConst);
